@@ -136,8 +136,8 @@ $$('[data-shape]').forEach((b, _, all) => b.onclick = () => { shape = b.dataset.
 const roles = {
   biostat: [$('#rolePitch').textContent, [['#thesis', 'MSc thesis on a national health survey'], ['#coursework', 'Clinical trial and survival analyses'], ['#medtech', 'Consulting for Tygerberg Hospital']]],
   ds: ['I can take a messy dataset from cleaning to modelling to a clear recommendation. I check my assumptions, compare models fairly and tell you when a simple one is good enough.', [['#thesis', 'Five algorithms compared on survey data'], ['#medtech', 'Models and dashboards for clients'], ['#lab', 'A live Bayesian sampler']]],
-  ml: ['I’ve built deep learning pipelines in TensorFlow, adapted a spiking neural network at EPFL and built AI features into working products. I know the maths underneath, which helps when a model misbehaves.', [['#honours', 'A neural network for DNA, with code'], ['#epfl', 'Spiking neural networks at EPFL'], ['#tirelo', 'An AI system that sorts WhatsApp reports']]],
-  analyst: ['I turn data into dashboards and reports that people act on. I work in R, Python, SQL and Power BI, and I explain results in plain language, because I also do that as a writing consultant.', [['#medtech', 'Hospital sick leave analysis'], ['#writing', 'Explaining statistics to non-statisticians'], ['#skills', 'My tools, with proof']]],
+  ml: ['Machine learning is one of my strongest areas. I’ve built deep learning pipelines in TensorFlow, adapted a spiking neural network at EPFL and built AI features into working products. I know the maths underneath, which helps when a model misbehaves.', [['#honours', 'A neural network for DNA, with code'], ['#epfl', 'Spiking neural networks at EPFL'], ['#tirelo', 'An AI system that sorts WhatsApp reports']]],
+  analyst: ['I turn data into dashboards and reports that people act on. I work in SQL, R, Python, R Shiny and Power BI, and I explain results in plain language, because I also do that as a writing consultant.', [['#medtech', 'Hospital sick leave analysis'], ['#writing', 'Explaining statistics to non-statisticians'], ['#skills', 'My tools, with proof']]],
   fintech: ['The maths behind patient risk also works for credit risk, fraud and customer behaviour. I bring that training, plus experience building AI products, and I want to use it where decisions move fast.', [['#fintech', 'How my skills carry over to finance'], ['#thesis', 'Risk modelling, tested carefully'], ['#medtech', 'Projects with actuarial and engineering students']]],
   research: ['I’ve designed studies, written simulations and presented my work in South Africa and Switzerland. I care about reproducible analysis and about being honest when the data can’t answer the question.', [['#thesis', 'MSc thesis and SASA 2026 poster'], ['#epfl', 'EPFL Summer Research Program'], ['#honours', 'Honours research, cum laude']]]
 };
@@ -209,6 +209,7 @@ const skills = {
     'Statistical consulting': ['I turn a client’s question into an analysis plan, a result and a report they can use.', '#medtech']
   },
   'Machine learning and AI': {
+    'Predictive modelling': ['I compared five algorithms in my thesis, and checked accuracy, calibration and real-world usefulness.', '#thesis'],
     'Deep learning': ['I trained a network with skip connections and a custom loss function on DNA sequence data.', '#honours'],
     'TensorFlow': ['Used to build and train the neural networks in my honours project.', '#honours'],
     'scikit-learn': ['Used for preprocessing, cross-validation and model evaluation in my honours project.', '#honours'],
@@ -221,7 +222,8 @@ const skills = {
   'Programming and tools': {
     'R': ['My main language for statistics. I used it for survival, regression and Bayesian work throughout my MSc.', '#coursework'],
     'Python': ['I used it for deep learning, sequencing data and computational neuroscience.', '#honours'],
-    'SQL': ['Databases behind my products: SQLite in Tirelo AI and Postgres in SisterShield AI.', '#tirelo'],
+    'R Shiny': ['I built an interactive app for a cholesterol study, with charts, a statistical model and plain explanations.', '#coursework'],
+    'SQL': ['I built the Postgres database behind SisterShield AI, including its tables, functions and access rules. Tirelo AI runs on SQLite.', '#sistershield'],
     'Stata': ['Part of my biostatistics toolkit, alongside R.', '#experience'],
     'SAS': ['I’m learning it now.', '#experience'],
     'Power BI': ['I use it for interactive reports and dashboards.', '#medtech'],
