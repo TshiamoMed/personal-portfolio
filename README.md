@@ -2,7 +2,7 @@
 
 Biostatistician, data scientist and founder of SisterShield Technologies (Pty) Ltd.
 
-**[Open the portfolio](https://tshiamomed.github.io/personal-portfolio/)** · [CV](assets/Tshiamo_Medupe_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/tshiamo-medupe) · [SisterShield AI](https://sistershield-ai.netlify.app)
+**[Open the portfolio](https://tshiamomed.github.io/personal-portfolio/)** · [Health and biostatistics CV](assets/Tshiamo_Medupe_CV_Health_Biostatistics.pdf) · [Fintech CV](assets/Tshiamo_Medupe_CV_Fintech.pdf) · [LinkedIn](https://www.linkedin.com/in/tshiamo-medupe) · [SisterShield AI](https://sistershield-ai.netlify.app)
 
 ![The portfolio home page](assets/img/share.png)
 
