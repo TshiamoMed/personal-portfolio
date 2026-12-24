@@ -39,6 +39,7 @@
   <img class="portrait" src="assets/img/tshiamo.webp" width="1086" height="1448" alt="Portrait of Tshiamo Medupe in a sage green shirt" fetchpriority="high">
   <div class="intro-copy">
     <p class="lead">I’m a biostatistician, data scientist and founder. I find what the data can honestly tell us, then build something people can use.</p>
+    <p class="place">Based in Cape Town and willing to relocate.</p>
     <p class="actions"><a class="btn" href="#ventures">See my work</a><a class="btn quiet" href="assets/Tshiamo_Medupe_CV.pdf" download>Download CV</a></p>
   </div>
 </section>
@@ -127,7 +128,12 @@
       <p class="meta">MSc Biostatistics thesis, Stellenbosch University, 2025 to 2026. Presented as a poster at SASA 2026.</p>
       <p>I analysed 4,003 women from the 2016 South Africa Demographic and Health Survey, using survey-weighted regression, current-status survival models and machine learning.</p>
       <p>Women whose partner was often drunk had 4.6 times the odds of experiencing violence. The survival models taught me something just as useful: this kind of survey can’t tell us <em>when</em> violence first happens. I tested that with 2,000 simulated datasets and reported it plainly.</p>
-      <p class="tech">Survey weights, survival analysis, XGBoost, random forest, LASSO, SHAP, decision curves</p>
+      <dl class="tools">
+        <div><dt>Statistics</dt><dd>Survey-weighted logistic regression, prevalence ratios, attributable fractions, current-status survival models, splines</dd></div>
+        <div><dt>Machine learning</dt><dd>LASSO, elastic net, random forest, XGBoost, SHAP, grouped cross-validation</dd></div>
+        <div><dt>Checking the work</dt><dd>Multiple imputation, E-values, 14 sensitivity analyses, simulation, calibration, Brier scores, decision curves</dd></div>
+        <div><dt>R packages</dt><dd>survey, mice, glmnet, ranger, xgboost, tidyverse</dd></div>
+      </dl>
     </div>
     <div class="quiz">
       <h4>Take a guess</h4>
@@ -149,8 +155,9 @@
     <article id="epfl">
       <h3>A brain model that weighs effort against reward</h3>
       <p class="meta">EPFL Summer Research Program, Hummel Lab, Switzerland, 2026</p>
-      <p>I was one of 23 students, representing 23 countries. I adapted CBGTPy, a spiking neural network of the brain’s decision circuits, so it could perform an effort-based decision task. We then compared its behaviour with data from human participants.</p>
-      <p class="tech">Python, Cython, computational neuroscience</p>
+      <p>I worked with a spiking neural network that mimics the brain. Its simulated neurons fire like real ones, in the circuits we use to make decisions. I adapted it to effort-based decision-making: is this reward worth the work?</p>
+      <p>I designed the simulation, changed the model’s code, ran the experiments and analysed the choices it made. I also joined lab sessions with EEG caps and brain stimulation equipment. The results aren’t published yet, so I can’t share them here, but I’m happy to talk through the methods.</p>
+      <p class="tech">Python, Cython, CBGTPy, Git, NumPy, pandas, statsmodels, Matplotlib, Jupyter, factorial design, logistic regression, neuroengineering</p>
     </article>
     <article id="honours">
       <h3>Teaching a neural network to read DNA packaging</h3>
@@ -171,8 +178,26 @@
       <li><b>Child mortality in hospital</b><span>Risk factor modelling for children admitted to hospital</span></li>
       <li><b>Crossover trial</b><span>Analysis of a two-period trial of a treatment for bedwetting</span></li>
       <li><b>Choosing a trial’s primary outcome</b><span>Advice to a clinical team comparing five ways to measure blood pressure change</span></li>
+      <li><b>Causal inference</b><span>Average treatment effect estimated from observational data, using propensity scores and stabilised inverse probability weights</span></li>
       <li><b>Bayesian modelling</b><span>Group project in Stan, with priors, MCMC chains and convergence checks</span></li>
     </ul>
+  </div>
+
+  <div id="modules" class="modules">
+    <h3>Where I’m strongest</h3>
+    <p>I passed 10 of my 11 marked master’s modules with distinction. These are my top results.</p>
+    <ul>
+      <li><b>100%</b><span>Algorithms in Bioinformatics (Honours)</span></li>
+      <li><b>96%</b><span>Data Management and Statistical Computing</span></li>
+      <li><b>92%</b><span>Bayesian Data Analysis</span></li>
+      <li><b>88%</b><span>Fundamentals of Epidemiology</span></li>
+      <li><b>87%</b><span>Categorical Data and Generalised Linear Models</span></li>
+      <li><b>87%</b><span>Design and Analysis of Clinical Trials</span></li>
+      <li><b>85%</b><span>Principles of Statistical Inference</span></li>
+      <li><b>83%</b><span>Analysis of Survival Data</span></li>
+      <li><b>83%</b><span>Mathematical Statistics</span></li>
+    </ul>
+    <p>I also studied causal inference for observational data, longitudinal data analysis, biostatistical consulting, linear models, machine learning in bioinformatics, scientific computing and advanced bioinformatics.</p>
   </div>
 </section>
 
@@ -198,7 +223,7 @@
     <li id="medtech"><time>2024 to now</time><div><h3>Founder and lead analyst, Med Tech Consulting</h3><p>I build models, dashboards and reports for clients in health care, finance and academia. For Tygerberg Hospital, I worked with a master’s student to analyse nursing staff sick leave, from cleaning the data to reporting back to the team.</p></div></li>
     <li id="writing"><time>2025 to now</time><div><h3>Writing consultant, Stellenbosch University</h3><p>I help postgraduate students write clearly and explain statistical results to people who aren’t statisticians.</p></div></li>
     <li id="facilitator"><time>2025 to now</time><div><h3>Learning facilitator, Stellenbosch University</h3><p>I support students through difficult material, and I’m trained in learning facilitation. I like the moment when a hard idea finally makes sense.</p></div></li>
-    <li><time>2024 to now</time><div><h3>Maths and statistics tutor, and society treasurer</h3><p>I’ve given more than 50 hours of tutoring, and students improved their results by about 30%. I also manage the Queer Society’s finances.</p></div></li>
+    <li><time>2024 to now</time><div><h3>Maths and statistics tutor, and society treasurer</h3><p>I’ve given more than 200 hours of tutoring, and students improved their results by about 30%. I also manage the Queer Society’s finances.</p></div></li>
     <li><time>2026</time><div><h3>Monitoring and evaluation officer, Life of Purpose Impact Foundation Society</h3><p>I served the society at the University of Pretoria during 2026.</p></div></li>
     <li><time>2020 to now</time><div><h3>Ambassador, Manox Foundation</h3><p>I lead outreach and fundraising. We’ve raised more than 5,000 sanitary pads and pairs of school shoes, and reached over 20 schools with campaigns against gender-based violence and bullying.</p></div></li>
   </ol>
@@ -247,10 +272,10 @@
 
 <footer id="contact" class="dark"><div class="wrap">
   <h2>Let’s work together</h2>
-  <p class="sub">I’m open to data science, machine learning, analytics and biostatistics roles, and to research collaborations.</p>
+  <p class="sub">I’m open to data science, machine learning, analytics and biostatistics roles, and to research collaborations. I’m based in Cape Town and willing to relocate.</p>
   <p class="actions"><a class="btn" href="mailto:medupet35@icloud.com">Email me</a><a class="btn quiet" href="assets/Tshiamo_Medupe_CV.pdf" download>Download CV</a></p>
   <ul class="links"><li><a href="https://www.linkedin.com/in/tshiamo-medupe" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/TshiamoMed" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://sistershield-ai.netlify.app" target="_blank" rel="noopener">SisterShield AI</a></li><li><button type="button" id="replay">Replay the welcome</button></li></ul>
-  <p class="fine">Based in Stellenbosch, South Africa. I speak English and Setswana. © 2026 Tshiamo Medupe</p>
+  <p class="fine">I speak English and Setswana. © 2026 Tshiamo Medupe</p>
 </div></footer>
 <script src="js/main.js"></script>
 </body>

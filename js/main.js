@@ -137,7 +137,7 @@ const roles = {
   biostat: [$('#rolePitch').textContent, [['#thesis', 'MSc thesis on a national health survey'], ['#coursework', 'Clinical trial and survival analyses'], ['#medtech', 'Consulting for Tygerberg Hospital']]],
   ds: ['I can take a messy dataset from cleaning to modelling to a clear recommendation. I check my assumptions, compare models fairly and tell you when a simple one is good enough.', [['#thesis', 'Five algorithms compared on survey data'], ['#medtech', 'Models and dashboards for clients'], ['#lab', 'A live Bayesian sampler']]],
   ml: ['I’ve built deep learning pipelines in TensorFlow, adapted a spiking neural network at EPFL and built AI features into working products. I know the maths underneath, which helps when a model misbehaves.', [['#honours', 'A neural network for DNA, with code'], ['#epfl', 'Spiking neural networks at EPFL'], ['#tirelo', 'An AI system that sorts WhatsApp reports']]],
-  analyst: ['I turn data into dashboards and reports that people act on. I work in R, Python and SQL, and I explain results in plain language, because I also do that as a writing consultant.', [['#medtech', 'Hospital sick leave analysis'], ['#writing', 'Explaining statistics to non-statisticians'], ['#skills', 'My tools, with proof']]],
+  analyst: ['I turn data into dashboards and reports that people act on. I work in R, Python, SQL and Power BI, and I explain results in plain language, because I also do that as a writing consultant.', [['#medtech', 'Hospital sick leave analysis'], ['#writing', 'Explaining statistics to non-statisticians'], ['#skills', 'My tools, with proof']]],
   research: ['I’ve designed studies, written simulations and presented my work in South Africa and Switzerland. I care about reproducible analysis and about being honest when the data can’t answer the question.', [['#thesis', 'MSc thesis and SASA 2026 poster'], ['#epfl', 'EPFL Summer Research Program'], ['#honours', 'Honours research, cum laude']]]
 };
 $$('[data-role]').forEach((b, _, all) => b.onclick = () => {
@@ -197,6 +197,11 @@ const skills = {
     'Survival analysis': ['I used current-status survival models in my thesis, and analysed a prostate cancer screening trial.', '#thesis'],
     'Longitudinal data': ['Mixed models and GEE for repeated measurements, such as vision tests over a year.', '#coursework'],
     'Bayesian modelling': ['Stan, JAGS and MCMC. The sampler on this page is one I can explain line by line.', '#lab'],
+    'Causal inference': ['I estimate treatment effects from observational data with propensity scores and inverse probability weights.', '#coursework'],
+    'Generalised linear models': ['Logistic, Poisson and related models. I earned 87% for this module.', '#modules'],
+    'Mathematical statistics': ['Likelihood, estimation and inference from first principles. I earned 83% for this module.', '#modules'],
+    'Epidemiology': ['Study design, bias and measures of risk. I earned 88% for this module.', '#modules'],
+    'Missing data': ['I used multiple imputation to test how missing answers affected my thesis results.', '#thesis'],
     'Survey-weighted regression': ['I used the full survey design of a national health survey in my thesis.', '#thesis'],
     'Clinical trials': ['Trial design, group-sequential and adaptive designs, crossover trials and meta-analysis.', '#coursework'],
     'Simulation studies': ['I ran 2,000 simulated datasets to test whether a survival model could be trusted.', '#thesis'],
@@ -208,7 +213,8 @@ const skills = {
     'scikit-learn': ['Used for preprocessing, cross-validation and model evaluation in my honours project.', '#honours'],
     'XGBoost and random forests': ['Compared fairly against simpler models in my thesis, using grouped cross-validation.', '#thesis'],
     'Explainable AI': ['I used SHAP and decision curves to show what drives a prediction and whether it’s useful.', '#thesis'],
-    'Spiking neural networks': ['I adapted a model of the brain’s decision circuits at EPFL.', '#epfl'],
+    'Spiking neural networks': ['I adapted a network that mimics the brain to effort-based decision-making at EPFL.', '#epfl'],
+    'Neuroengineering': ['I combined brain modelling with lab sessions on EEG and brain stimulation at EPFL.', '#epfl'],
     'AI products': ['Language models sort community reports in Tirelo AI and power the helper in SisterShield AI.', '#tirelo']
   },
   'Programming and tools': {
@@ -217,12 +223,17 @@ const skills = {
     'SQL': ['Databases behind my products: SQLite in Tirelo AI and Postgres in SisterShield AI.', '#tirelo'],
     'Stata': ['Part of my biostatistics toolkit, alongside R.', '#experience'],
     'SAS': ['I’m learning it now.', '#experience'],
+    'Power BI': ['I use it for interactive reports and dashboards.', '#medtech'],
+    'Power Automate': ['I use it to take repetitive steps out of reporting and admin.', '#medtech'],
+    'Git': ['I tracked my model changes with Git at EPFL, and use it for my own products and this site.', '#epfl'],
+    'Cython': ['The spiking network I adapted at EPFL runs on Python and Cython code.', '#epfl'],
+    'JavaScript': ['The Tirelo AI prototype runs on it, and so does everything interactive on this page.', '#tirelo'],
     'TypeScript and React Native': ['The SisterShield AI mobile app is built with both.', '#sistershield'],
     'High-performance computing': ['I aligned and processed sequencing reads on a computing cluster.', '#honours'],
     'Dashboards': ['Built for consulting clients, and for municipal staff in Tirelo AI.', '#medtech']
   },
   'Working with people': {
-    'Teaching': ['More than 50 hours of maths and statistics tutoring, plus learning facilitation.', '#facilitator'],
+    'Teaching': ['More than 200 hours of maths and statistics tutoring, plus learning facilitation.', '#facilitator'],
     'Scientific writing': ['I coach postgraduate students as a writing consultant.', '#writing'],
     'Leadership': ['I founded two ventures, took part in MatiesLead and lead community outreach.', '#certificates'],
     'Presenting research': ['Posters at SASA 2026 and at the EPFL programme’s closing symposium.', '#research']
