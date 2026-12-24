@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tshiamo Medupe, biostatistician and data scientist</title>
+<meta name="description" content="Portfolio of Tshiamo Medupe: biostatistician, data scientist, machine learning researcher and founder of SisterShield Technologies (Pty) Ltd.">
+<meta name="theme-color" content="#FFD9E8">
+<meta property="og:title" content="Tshiamo Medupe, biostatistician and data scientist">
+<meta property="og:description" content="Statistics, machine learning and health data, from a national survey to a safety app.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tshiamomed.github.io/personal-portfolio/">
+<meta property="og:image" content="https://tshiamomed.github.io/personal-portfolio/assets/img/share.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23DB1F75'/%3E%3Cpath d='M3 25c7 0 7-17 13-17s6 17 13 17' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/unbounded-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>if(!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-on')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div id="intro" role="dialog" aria-label="Welcome">
+  <canvas id="introDots" aria-hidden="true"></canvas>
+  <p><span>Welcome to the introduction of</span><strong>Tshiamo Medupe</strong></p>
+  <button type="button" id="introSkip">Skip</button>
+</div>
+
+<header class="nav">
+  <a class="brand" href="#top">Tshiamo Medupe</a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links" aria-label="Main">
+    <a href="#ventures">Ventures</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <h1><span>Tshiamo</span> <span>Medupe</span></h1>
+  <img class="portrait" src="assets/img/tshiamo.webp" width="1086" height="1448" alt="Portrait of Tshiamo Medupe in a sage green shirt" fetchpriority="high">
+  <div class="intro-copy">
+    <p class="lead">I’m a biostatistician, data scientist and founder. I find what the data can honestly tell us, then build something people can use.</p>
+    <p class="actions"><a class="btn" href="#ventures">See my work</a><a class="btn quiet" href="assets/Tshiamo_Medupe_CV.pdf" download>Download CV</a></p>
+  </div>
+</section>
+
+<section class="field" aria-label="Interactive picture of my fields">
+  <canvas id="dots" aria-hidden="true"></canvas>
+  <div class="field-ui">
+    <div class="tabs" role="group" aria-label="Choose a shape">
+      <button type="button" data-shape="bell" aria-pressed="true">Statistics</button>
+      <button type="button" data-shape="survival" aria-pressed="false">Biostatistics</button>
+      <button type="button" data-shape="network" aria-pressed="false">Machine learning</button>
+      <button type="button" data-shape="shield" aria-pressed="false">Impact</button>
+    </div>
+    <p id="shapeText" aria-live="polite">A normal distribution. Most of what I do starts with asking how the data vary, and why.</p>
+  </div>
+</section>
+
+<section class="wrap" id="roles">
+  <h2>What are you hiring for?</h2>
+  <p class="sub">Pick a role and I’ll show you the work that fits it best.</p>
+  <div class="tabs light" role="group" aria-label="Choose a role" id="roleTabs">
+    <button type="button" data-role="biostat" aria-pressed="true">Biostatistician</button>
+    <button type="button" data-role="ds" aria-pressed="false">Data scientist</button>
+    <button type="button" data-role="ml" aria-pressed="false">Machine learning</button>
+    <button type="button" data-role="analyst" aria-pressed="false">Data analyst</button>
+    <button type="button" data-role="research" aria-pressed="false">Researcher</button>
+  </div>
+  <div class="role" aria-live="polite"><p id="rolePitch">I trained in survival analysis, longitudinal data, Bayesian methods and clinical trials, with an 85% average across my MSc. I’m also trained in Good Clinical Practice, ICH E6 (R2).</p><ul id="roleProof">
+    <li><a href="#thesis">MSc thesis on a national health survey</a></li><li><a href="#coursework">Clinical trial and survival analyses</a></li><li><a href="#medtech">Consulting for Tygerberg Hospital</a></li></ul></div>
+</section>
+
+<section class="dark" id="ventures"><div class="wrap">
+  <h2>I founded SisterShield Technologies (Pty) Ltd</h2>
+  <p class="sub">It’s a registered South African technology company. We build AI products for problems I see around me: safety, public services and health care.</p>
+
+  <article class="flagship" id="sistershield">
+    <a class="shot" href="https://sistershield-ai.netlify.app" target="_blank" rel="noopener" aria-label="Open the SisterShield AI website"><img src="assets/img/sistershield-site.webp" width="1280" height="860" loading="lazy" alt="Welcome screen of the SisterShield AI website, with a pink shield logo"></a>
+    <div>
+      <p class="status">In early testing</p>
+      <h3>SisterShield AI</h3>
+      <p>A personal safety app for women and LGBTQ+ people in South Africa. It grew out of my research on intimate partner violence.</p>
+      <ul>
+        <li>One-tap SOS that records and prepares an alert for the people you trust</li>
+        <li>Safe Walk, live check-ins and an evidence vault that can’t be edited</li>
+        <li>An AI helper in six South African languages</li>
+      </ul>
+      <p class="tech">React Native, Expo, TypeScript, Supabase</p>
+      <a class="btn" href="https://sistershield-ai.netlify.app" target="_blank" rel="noopener">Visit SisterShield AI</a>
+    </div>
+  </article>
+
+  <article class="tirelo" id="tirelo">
+    <div>
+      <p class="status">Working prototype</p>
+      <h3>Tirelo AI</h3>
+      <p><i lang="tn">Tirelo</i> means service in Setswana. Residents report a burst pipe or power cut on WhatsApp, and Tirelo works out what it is, how urgent it is and who has to fix it.</p>
+      <p>It covers all 213 South African municipalities that deliver services, sorts reports into 38 categories, and reads messages in any of the 11 official written languages.</p>
+      <p class="tech">Node.js, SQLite, language models, WhatsApp, speech to text</p>
+    </div>
+    <div class="phone">
+      <img src="assets/img/tirelo-logo-white.png" width="620" height="198" alt="Tirelo AI" loading="lazy">
+      <p>Tap a message to see how it gets sorted.</p>
+      <div id="msgs">
+        <button type="button" data-m="0" aria-pressed="true">There’s a burst pipe on our street</button>
+        <button type="button" data-m="1" aria-pressed="false" lang="tn">Ga go na motlakase mo Mahikeng</button>
+        <button type="button" data-m="2" aria-pressed="false">A live wire is down near the school</button>
+      </div>
+      <dl id="triage" aria-live="polite"><div><dt>Problem</dt><dd>Burst pipe</dd></div><div><dt>Urgency</dt><dd>High</dd></div><div><dt>Goes to</dt><dd>Municipal water department</dd></div></dl>
+      <small>Scripted example, not live output.</small>
+    </div>
+  </article>
+
+  <article class="pholo" id="pholo">
+    <p class="status">In design</p>
+    <h3>Pholo AI</h3>
+    <p><i lang="tn">Pholo</i> means health in Setswana. I’m designing it to shorten queues at public clinics, with WhatsApp bookings, medication reminders and pre-visit questions in the patient’s own language. It won’t diagnose. It gets the right information to clinic staff sooner.</p>
+  </article>
+</div></section>
+
+<section class="wrap" id="research">
+  <h2>Research</h2>
+
+  <article class="study" id="thesis">
+    <div>
+      <h3>Who is at risk of partner violence, when, and why?</h3>
+      <p class="meta">MSc Biostatistics thesis, Stellenbosch University, 2025 to 2026. Presented as a poster at SASA 2026.</p>
+      <p>I analysed 4,003 women from the 2016 South Africa Demographic and Health Survey, using survey-weighted regression, current-status survival models and machine learning.</p>
+      <p>Women whose partner was often drunk had 4.6 times the odds of experiencing violence. The survival models taught me something just as useful: this kind of survey can’t tell us <em>when</em> violence first happens. I tested that with 2,000 simulated datasets and reported it plainly.</p>
+      <p class="tech">Survey weights, survival analysis, XGBoost, random forest, LASSO, SHAP, decision curves</p>
+    </div>
+    <div class="quiz">
+      <h4>Take a guess</h4>
+      <p>What improved my prediction model more?</p>
+      <div class="guess"><button type="button" data-g="algo">A smarter algorithm</button><button type="button" data-g="info">Better information</button></div>
+      <div id="answer" hidden>
+        <p id="verdict" aria-live="polite"></p>
+        <figure>
+          <figcaption>Prediction accuracy (AUC) across five algorithms</figcaption>
+          <div class="auc"><span>Without partner information</span><div class="track"><i style="left:32%;width:2%"></i></div><b>0.66 to 0.67</b></div>
+          <div class="auc"><span>With partner information</span><div class="track"><i style="left:56%;width:2%"></i></div><b>0.78 to 0.79</b></div>
+          <div class="axis"><span>0.5, a coin toss</span><span>1.0, perfect</span></div>
+        </figure>
+      </div>
+    </div>
+  </article>
+
+  <div class="pair">
+    <article id="epfl">
+      <h3>A brain model that weighs effort against reward</h3>
+      <p class="meta">EPFL Summer Research Program, Hummel Lab, Switzerland, 2026</p>
+      <p>I was one of 23 students, representing 23 countries. I adapted CBGTPy, a spiking neural network of the brain’s decision circuits, so it could perform an effort-based decision task. We then compared its behaviour with data from human participants.</p>
+      <p class="tech">Python, Cython, computational neuroscience</p>
+    </article>
+    <article id="honours">
+      <h3>Teaching a neural network to read DNA packaging</h3>
+      <p class="meta">BSc Honours in Bioinformatics, <i>cum laude</i>, Stellenbosch University, 2024</p>
+      <p>I built the whole pipeline, from raw sequencing reads to a trained deep network, to predict where DNA wraps around nucleosomes. On test data from resting yeast cells it reached an R² of 0.67. The sleeping sickness parasite, <i>T. brucei</i>, was much harder, and I explain why in the write-up.</p>
+      <p class="tech">TensorFlow, skip connections, Baum-Welch, Bowtie2, high-performance computing</p>
+      <a href="https://github.com/TshiamoMed/Neural-Net-training-using-nucleosome-positioning-sequences" target="_blank" rel="noopener">See the code on GitHub</a>
+    </article>
+  </div>
+
+  <div id="coursework" class="course">
+    <h3>Projects from my master’s</h3>
+    <ul>
+      <li><b>Recovery after surgery</b><span>Consulting brief on QoR-15 recovery scores from 154 patients, from the client’s question to a final report</span></li>
+      <li><b>Prostate cancer screening</b><span>Survival analysis of a randomised trial of PSA screening, including competing causes of death</span></li>
+      <li><b>Vision loss over time</b><span>Longitudinal analysis of a 240-patient macular degeneration trial</span></li>
+      <li><b>Hypertension and birth weight</b><span>Logistic regression on 641 births, with interaction and model checks</span></li>
+      <li><b>Child mortality in hospital</b><span>Risk factor modelling for children admitted to hospital</span></li>
+      <li><b>Crossover trial</b><span>Analysis of a two-period trial of a treatment for bedwetting</span></li>
+      <li><b>Choosing a trial’s primary outcome</b><span>Advice to a clinical team comparing five ways to measure blood pressure change</span></li>
+      <li><b>Bayesian modelling</b><span>Group project in Stan, with priors, MCMC chains and convergence checks</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="lab" id="lab"><div class="wrap">
+  <div>
+    <h2>Play with some Bayesian statistics</h2>
+    <p>This is a Metropolis-Hastings sampler running live in your browser. It wanders around, trying to discover the dark curve using nothing but small random steps.</p>
+    <p>Move the slider. Tiny steps get stuck on one hill. Huge steps keep getting rejected. The skill is in the tuning.</p>
+    <label for="step">Step size <output id="stepOut">2.0</output></label>
+    <input id="step" type="range" min="0.1" max="20" step="0.1" value="2">
+    <p class="actions"><button class="btn" type="button" id="mcToggle">Pause</button><button class="btn quiet" type="button" id="mcReset">Start again</button></p>
+  </div>
+  <figure>
+    <canvas id="mcmc" role="img" aria-label="Histogram of samples gradually filling in under a curve with two peaks"></canvas>
+    <figcaption><span class="key bar"></span>Samples <span class="key line"></span>Target <span id="mcStats"></span></figcaption>
+  </figure>
+</div></section>
+
+<section class="wrap" id="experience">
+  <h2>Experience</h2>
+  <ol class="jobs">
+    <li><time>2026 to now</time><div><h3>Founder and lead developer, SisterShield Technologies</h3><p>I design, build and test the company’s products, from the first idea to a working app.</p></div></li>
+    <li id="medtech"><time>2024 to now</time><div><h3>Founder and lead analyst, Med Tech Consulting</h3><p>I build models, dashboards and reports for clients in health care, finance and academia. For Tygerberg Hospital, I worked with a master’s student to analyse nursing staff sick leave, from cleaning the data to reporting back to the team.</p></div></li>
+    <li id="writing"><time>2025 to now</time><div><h3>Writing consultant, Stellenbosch University</h3><p>I help postgraduate students write clearly and explain statistical results to people who aren’t statisticians.</p></div></li>
+    <li id="facilitator"><time>2025 to now</time><div><h3>Learning facilitator, Stellenbosch University</h3><p>I support students through difficult material, and I’m trained in learning facilitation. I like the moment when a hard idea finally makes sense.</p></div></li>
+    <li><time>2024 to now</time><div><h3>Maths and statistics tutor, and society treasurer</h3><p>I’ve given more than 50 hours of tutoring, and students improved their results by about 30%. I also manage the Queer Society’s finances.</p></div></li>
+    <li><time>2026</time><div><h3>Monitoring and evaluation officer, Life of Purpose Impact Foundation Society</h3><p>I served the society at the University of Pretoria during 2026.</p></div></li>
+    <li><time>2020 to now</time><div><h3>Ambassador, Manox Foundation</h3><p>I lead outreach and fundraising. We’ve raised more than 5,000 sanitary pads and pairs of school shoes, and reached over 20 schools with campaigns against gender-based violence and bullying.</p></div></li>
+  </ol>
+  <div class="edu">
+    <h3>Education</h3>
+    <ul>
+      <li><b>MSc Biostatistics</b><span>Stellenbosch University, 2025 to 2026. Thesis submitted December 2026, 85% average.</span></li>
+      <li><b>BSc Honours, Bioinformatics and Computational Biology</b><span>Stellenbosch University, 2024. <i>Cum laude</i>.</span></li>
+      <li><b>Bachelor of Applied Sciences, Biotechnology</b><span>Durban University of Technology, 2021 to 2023.</span></li>
+    </ul>
+    <h3>Memberships</h3>
+    <ul><li><b>SASA</b><span>South African Statistical Association</span></li><li><b>IBS</b><span>International Biometric Society</span></li></ul>
+  </div>
+</section>
+
+<section class="skills" id="skills"><div class="wrap">
+  <h2>Skills, with proof</h2>
+  <p class="sub">Tap any skill to see where I’ve used it.</p>
+  <div class="skillgrid"><div id="skillList"></div>
+  <aside id="proof" aria-live="polite"><h3>R</h3><p>My main language for statistics. I used it for survival, regression and Bayesian work throughout my MSc.</p><a href="#coursework">See the projects</a></aside></div>
+</div></section>
+
+<section class="wrap" id="certificates">
+  <h2>Certificates and awards</h2>
+  <p class="sub">Tap a certificate to see it full size.</p>
+  <div class="certs">
+    <button type="button" data-img="matieslead"><img loading="lazy" src="assets/certificates/matieslead.webp" width="919" height="1300" alt=""><b>MatiesLead</b><span>Stellenbosch University, 2025 to 2026</span></button>
+    <button type="button" data-img="epfl-srp"><img loading="lazy" src="assets/certificates/epfl-srp.webp" width="919" height="1300" alt=""><b>EPFL Summer Research Program</b><span>Switzerland, 2026</span></button>
+    <button type="button" data-img="learning-facilitation"><img loading="lazy" src="assets/certificates/learning-facilitation.webp" width="919" height="1300" alt=""><b>Learning Facilitation, Level 1</b><span>Stellenbosch University, 2024</span></button>
+    <button type="button" data-img="drone-detection"><img loading="lazy" src="assets/certificates/drone-detection.webp" width="1300" height="886" alt=""><b>Drone Detection Workshop</b><span>Deep Learning IndabaX, 2025</span></button>
+    <button type="button" data-img="life-of-purpose"><img loading="lazy" src="assets/certificates/life-of-purpose.webp" width="1300" height="920" alt=""><b>Monitoring and Evaluation Officer</b><span>Life of Purpose, 2026</span></button>
+  </div>
+  <div class="more">
+    <div><h3>Awards</h3><ul><li>Maties Leadership Award, Stellenbosch University</li><li>BSc Honours <i>cum laude</i></li></ul></div>
+    <div><h3>More training</h3><ul><li>Good Clinical Practice, ICH E6 (R2)</li><li>Full Stack Development, FNB App Academy, 2025</li><li>Software Development, Power Learn Academy, 2024</li><li>Introduction to Generative AI, AWS Educate</li><li>Google Cloud Computing Foundation</li><li>ISO 9001:2015 Quality Management Systems</li></ul></div>
+  </div>
+</section>
+<dialog id="viewer"><form method="dialog"><button aria-label="Close certificate">Close</button></form><img alt=""></dialog>
+
+<section class="why" id="why"><div class="wrap">
+  <h2>I’m a curious person, and I like to be useful</h2>
+  <p>Every number in a health dataset is someone’s life. That’s what keeps me careful, and it’s what keeps me going. I want my work to reach the people it’s about, whether that means a clearer study, a safer walk home or a shorter clinic queue.</p>
+  <p>Curiosity has taken me from biotechnology to bioinformatics, biostatistics, neuroscience and building software. I’m still happiest when I’m learning something I couldn’t do last month.</p>
+</div></section>
+</main>
+
+<footer id="contact" class="dark"><div class="wrap">
+  <h2>Let’s work together</h2>
+  <p class="sub">I’m open to data science, machine learning, analytics and biostatistics roles, and to research collaborations.</p>
+  <p class="actions"><a class="btn" href="mailto:medupet35@icloud.com">Email me</a><a class="btn quiet" href="assets/Tshiamo_Medupe_CV.pdf" download>Download CV</a></p>
+  <ul class="links"><li><a href="https://www.linkedin.com/in/tshiamo-medupe" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/TshiamoMed" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://sistershield-ai.netlify.app" target="_blank" rel="noopener">SisterShield AI</a></li><li><button type="button" id="replay">Replay the welcome</button></li></ul>
+  <p class="fine">Based in Stellenbosch, South Africa. I speak English and Setswana. © 2026 Tshiamo Medupe</p>
+</div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
